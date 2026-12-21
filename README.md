@@ -1,53 +1,43 @@
-<div align="center">
+<img src="./assets/hero.svg" width="100%" alt="Richard: 5G open source, from MAC to PHY" />
 
-# Salut, ça va? Je m'appelle Richard (`Richard-yq`) 👋
+<img src="./assets/stack.svg" width="100%" alt="5G NR protocol stack with the MAC and PHY layers highlighted" />
 
+## 📡 5G projects
 
-<!-- 動態打字 -->
-<a href="https://git.io/typing-svg">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&pause=1000&color=00F0FF&center=true&vCenter=true&width=500&lines=5G+Open+Source;MAC+Layer+%26+PHY+Layer" alt="Typing SVG" />
-</a>
+| Project | What it is |
+| :-- | :-- |
+| [**NTUST-OSC-DU-nFAPI**](https://github.com/Richard-yq/NTUST-OSC-DU-nFAPI) | Small cell integration: OSC DU-High talking to the OAI PNF over nFAPI |
+| [**o1-adapter**](https://github.com/Richard-yq/o1-adapter) | O1 adapter for OpenAirInterface |
+| [**ocloud-helm-templates**](https://github.com/Richard-yq/ocloud-helm-templates) | Helm charts for OAI network functions: gNB, DU, CU, CU-CP and CU-UP |
+| [**5G-ML-Anomaly-Detection**](https://github.com/Richard-yq/5G-ML-Anomaly-Detection-Training-Guide) | Notebook guide to training an ML anomaly detector for 5G tests |
 
-</div>
+## 🥔 Off the air
 
----
+| Project | What it is |
+| :-- | :-- |
+| [**PotatoStep**](https://github.com/Richard-yq/PotatoStep) | iOS step sync for Apple Health, in SwiftUI |
+| [**GoGoPotato**](https://github.com/Richard-yq/GoGoPotato) | iOS location controller and GPX track simulator |
+| [**val-store-web**](https://github.com/Richard-yq/val-store-web) | VALORANT daily store and night market dashboard |
 
-### 🛠️ Tech Stack
+## 🛠️ Tools
 
-#### 📡 Wireless & Protocol
-![5G NR](https://img.shields.io/badge/5G_NR-00F0FF?style=for-the-badge&logo=5g&logoColor=black)
-![MAC Layer](https://img.shields.io/badge/MAC_Layer-7928CA?style=for-the-badge&logo=transmission-tower&logoColor=white)
-![PHY Layer](https://img.shields.io/badge/PHY_Layer-FF007F?style=for-the-badge&logo=antenna&logoColor=white)
-![3GPP](https://img.shields.io/badge/3GPP-004088?style=for-the-badge&logo=cellular&logoColor=white)
-![O-RAN](https://img.shields.io/badge/O--RAN-FF6F00?style=for-the-badge&logo=rss&logoColor=white)
-![FAPI/nFAPI](https://img.shields.io/badge/FAPI--nFAPI-E65100?style=for-the-badge&logo=microchip&logoColor=white)
-![RESTful API](https://img.shields.io/badge/RESTful_API-009688?style=for-the-badge&logo=fastapi&logoColor=white)
+![C](https://img.shields.io/badge/C-0d1424?style=for-the-badge&logo=c&logoColor=00f0ff)
+![C++](https://img.shields.io/badge/C++-0d1424?style=for-the-badge&logo=cplusplus&logoColor=00f0ff)
+![Python](https://img.shields.io/badge/Python-0d1424?style=for-the-badge&logo=python&logoColor=00f0ff)
+![Shell](https://img.shields.io/badge/Shell-0d1424?style=for-the-badge&logo=gnubash&logoColor=00f0ff)
+![Linux](https://img.shields.io/badge/Linux-0d1424?style=for-the-badge&logo=linux&logoColor=ff9a1f)
+![Docker](https://img.shields.io/badge/Docker-0d1424?style=for-the-badge&logo=docker&logoColor=ff9a1f)
+![Kubernetes](https://img.shields.io/badge/Kubernetes-0d1424?style=for-the-badge&logo=kubernetes&logoColor=ff9a1f)
+![Wireshark](https://img.shields.io/badge/Wireshark-0d1424?style=for-the-badge&logo=wireshark&logoColor=ff2e93)
+![O-RAN](https://img.shields.io/badge/O--RAN-0d1424?style=for-the-badge)
+![3GPP](https://img.shields.io/badge/3GPP-0d1424?style=for-the-badge)
+![REST API](https://img.shields.io/badge/REST_API-0d1424?style=for-the-badge)
 
-#### 💻 Languages & Systems
-![C](https://img.shields.io/badge/C-A8B9CC?style=for-the-badge&logo=c&logoColor=black)
-![C++](https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=c%2B%2B&logoColor=white)
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
-![Kubernetes](https://img.shields.io/badge/Kubernetes-326CE5?style=for-the-badge&logo=kubernetes&logoColor=white)
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
-![Shell](https://img.shields.io/badge/Shell-4EAA25?style=for-the-badge&logo=gnu-bash&logoColor=white)
-![Wireshark](https://img.shields.io/badge/Wireshark-1679A7?style=for-the-badge&logo=wireshark&logoColor=white)
+## 👾 Commit shooter
 
----
-
-<div align="center">
-
-### 📊 GitHub Overview Stats
+<img src="./assets/space-shooter.gif" width="100%" alt="Space shooter game played on my contribution graph" />
 
 <p align="center">
-  <img src="https://github-readme-stats-fast.vercel.app/api?username=Richard-yq&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" height="165" alt="GitHub Stats" />
-  <img src="https://github-readme-stats-fast.vercel.app/api/top-langs/?username=Richard-yq&layout=compact&theme=tokyonight&hide_border=true" height="165" alt="Top Languages" />
+  <img src="https://github-readme-stats-fast.vercel.app/api?username=Richard-yq&show_icons=true&hide_rank=true&hide_border=true&count_private=true&bg_color=070b14&title_color=00f0ff&icon_color=ff2e93&text_color=eef4ff" height="165" alt="GitHub stats" />
+  <img src="https://github-readme-stats-fast.vercel.app/api/top-langs/?username=Richard-yq&layout=compact&hide_border=true&bg_color=070b14&title_color=00f0ff&text_color=eef4ff" height="165" alt="Top languages" />
 </p>
-
-<br/>
-
-### 👾 Space Invaders Commit Shooter
-
-<img src="./assets/space-shooter.gif" width="100%" alt="Space Invaders Contribution Shooter" />
-
-</div>
